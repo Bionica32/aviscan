@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Политика конфиденциальности — aviScan</title>
+  <meta name="description" content="Какие данные использует расширение aviScan и где они хранятся.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="./"><img src="icon.svg" alt="">aviScan</a>
+    </div>
+  </header>
+
+  <main>
+    <h1 class="page">Политика конфиденциальности</h1>
+    <p class="updated">Действует с 6 декабря 2026 года · <a href="#en">English version</a></p>
+
+    <div class="summary">
+      <p><b>Коротко:</b> aviScan не собирает и никуда не отправляет ваши данные. Всё, что нужно расширению для работы, — настройки и история просмотренных объявлений — хранится только в вашем браузере, на вашем устройстве. У расширения нет сервера, аналитики, рекламы и трекеров.</p>
+    </div>
+
+    <h2>О расширении</h2>
+    <p>aviScan — расширение для браузера Google Chrome, которое фильтрует выдачу на сайте avito.ru: скрывает или приглушает забронированные объявления, объявления со стоп-словами, выбранных продавцов, компании, старые и уже просмотренные объявления, а также показывает на карточках дату публикации. Расширение независимое и не связано с компанией Авито.</p>
+
+    <h2>Какие данные хранятся</h2>
+    <p>Расширение сохраняет в локальном хранилище браузера (<code>chrome.storage.local</code>) только следующее:</p>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Данные</th><th>Зачем</th></tr>
+        <tr><td>Настройки фильтров: режимы, стоп-слова, выбранный срок для старых объявлений, включённые метки</td><td>Чтобы фильтры работали так, как вы их настроили</td></tr>
+        <tr><td>Список скрытых продавцов: внутренний идентификатор продавца на Авито и его имя, как оно показано в объявлении</td><td>Чтобы скрывать объявления этих продавцов</td></tr>
+        <tr><td>История объявлений: номера (ID) объявлений, которые попадались вам в выдаче или которые вы открывали, и время, когда это произошло</td><td>Для метки «видел» и фильтра «Просмотренные». Хранится не больше 20&nbsp;000 последних записей</td></tr>
+        <tr><td>Выбранная тема оформления</td><td>Чтобы попап и панель на странице были в выбранных цветах</td></tr>
+      </table>
+    </div>
+    <p>Эти данные не покидают ваше устройство. Разработчик не имеет к ним доступа.</p>
+
+    <h2>Что расширение читает на страницах Авито</h2>
+    <p>На страницах avito.ru расширение читает сведения о карточках объявлений, которые и так видны на странице: заголовок, описание, имя продавца, признак компании, дату публикации, отметки «Забронировано» и «Просмотрено». Эти сведения используются сразу, на этой же странице, только чтобы решить, показывать ли объявление, и никуда не сохраняются и не передаются, кроме перечисленного выше.</p>
+    <p>Расширение не читает и не сохраняет данные вашего аккаунта на Авито, сообщения, контакты, платёжные данные, пароли и содержимое других сайтов.</p>
+
+    <h2>Чего расширение не делает</h2>
+    <ul>
+      <li>не отправляет никаких данных на серверы разработчика или третьих лиц — у расширения вообще нет сетевых запросов;</li>
+      <li>не использует аналитику, счётчики, рекламу, cookies и трекеры;</li>
+      <li>не продаёт и не передаёт данные третьим лицам;</li>
+      <li>не использует данные для рекламы, оценки кредитоспособности или любых целей, не связанных с фильтрацией выдачи.</li>
+    </ul>
+
+    <h2>Разрешения</h2>
+    <ul>
+      <li><b>Хранилище (storage)</b> — чтобы сохранять настройки и историю на вашем устройстве.</li>
+      <li><b>Доступ к avito.ru</b> — чтобы фильтровать объявления на страницах Авито. На другие сайты расширение доступа не имеет.</li>
+    </ul>
+
+    <h2>Ссылки на другие сайты</h2>
+    <p>В расширении есть кнопка «Поддержать», которая открывает страницу сервиса для пожертвований в новой вкладке. Расширение при этом ничего этому сервису не передаёт. Если вы решите сделать пожертвование, ваши данные обрабатывает этот сервис по своей политике конфиденциальности.</p>
+
+    <h2>Как удалить данные</h2>
+    <ul>
+      <li>Историю объявлений можно очистить в попапе расширения: вкладка «Ещё» → «История» → «Очистить».</li>
+      <li>Скрытых продавцов можно вернуть на вкладке «Продавцы», а стоп-слова удалить на вкладке «Стоп-слова».</li>
+      <li>При удалении расширения из браузера все его данные удаляются автоматически.</li>
+    </ul>
+
+    <h2>Соответствие правилам Chrome Web Store</h2>
+    <p>Использование данных в aviScan соответствует <a href="https://developer.chrome.com/docs/webstore/program-policies/user-data-faq">правилам Chrome Web Store о пользовательских данных</a>, включая требования об ограниченном использовании (Limited Use).</p>
+
+    <h2>Изменения политики</h2>
+    <p>Если расширение начнёт обрабатывать данные иначе, эта страница будет обновлена до выхода такой версии, а дата вверху страницы изменится.</p>
+
+    <h2>Контакты</h2>
+    <p>Вопросы о конфиденциальности: <a href="mailto:aviscandev@gmail.com">aviscandev@gmail.com</a></p>
+
+    <hr>
+
+    <section id="en" lang="en">
+      <h1 class="page">Privacy Policy</h1>
+      <p class="updated">Effective December 6, 2026</p>
+
+      <div class="summary">
+        <p><b>In short:</b> aviScan does not collect or transmit your data. Everything the extension needs — your settings and the history of listings you have seen — is stored only in your browser, on your device. The extension has no server, no analytics, no ads and no trackers.</p>
+      </div>
+
+      <h2>What is stored</h2>
+      <p>The extension stores the following in the browser's local extension storage (<code>chrome.storage.local</code>):</p>
+      <ul>
+        <li>filter settings: modes, stop words, the age limit for listings, enabled labels;</li>
+        <li>the list of sellers you chose to hide: the seller's internal Avito ID and the name shown in the listing;</li>
+        <li>listing history: IDs of listings that appeared in your search results or that you opened, with timestamps (up to the 20,000 most recent entries), used for the “seen” label and the “Viewed” filter;</li>
+        <li>the selected color theme.</li>
+      </ul>
+      <p>This data never leaves your device and is not accessible to the developer.</p>
+
+      <h2>What is read on Avito pages</h2>
+      <p>On avito.ru pages the extension reads listing details that are already visible on the page (title, description, seller name, whether the seller is a company, publication date, “Reserved” and “Viewed” marks) solely to decide whether to show a listing. This information is processed on the page and is not stored or transmitted, except as listed above. The extension does not access your Avito account data, messages, contacts, payment details, passwords or any other websites.</p>
+
+      <h2>What the extension does not do</h2>
+      <ul>
+        <li>it makes no network requests and sends no data to the developer or third parties;</li>
+        <li>it uses no analytics, cookies, ads or trackers;</li>
+        <li>it does not sell or transfer user data to third parties;</li>
+        <li>it does not use data for advertising, creditworthiness or any purpose unrelated to filtering search results.</li>
+      </ul>
+
+      <h2>Permissions</h2>
+      <ul>
+        <li><b>storage</b> — to save settings and history on your device;</li>
+        <li><b>access to avito.ru</b> — to filter listings on Avito pages. The extension has no access to other websites.</li>
+      </ul>
+
+      <h2>Third-party links</h2>
+      <p>The “Support” button opens a donation service in a new tab. The extension sends nothing to that service; if you donate, your data is handled under that service's own privacy policy.</p>
+
+      <h2>Deleting your data</h2>
+      <p>You can clear the listing history in the extension popup (“Ещё” → “История” → “Очистить”), un-hide sellers and remove stop words in the corresponding tabs. Uninstalling the extension removes all of its data.</p>
+
+      <h2>Chrome Web Store compliance</h2>
+      <p>The use of information in aviScan adheres to the <a href="https://developer.chrome.com/docs/webstore/program-policies/user-data-faq">Chrome Web Store User Data Policy</a>, including the Limited Use requirements.</p>
+
+      <h2>Changes and contact</h2>
+      <p>If data handling changes, this page will be updated before such a version is released. Questions: <a href="mailto:aviscandev@gmail.com">aviscandev@gmail.com</a></p>
+    </section>
+  </main>
+
+  <footer>
+    aviScan — независимое расширение, не связанное с компанией Авито. · <a href="./">Главная</a>
+  </footer>
+</body>
+</html>
